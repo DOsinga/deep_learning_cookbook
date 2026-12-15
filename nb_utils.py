@@ -16,7 +16,7 @@ def download(url):
     
     
 def load_w2v(tokenizer=None):
-    word2vec_gz = download('https://s3.amazonaws.com/dl4j-distribution/GoogleNews-vectors-negative300.bin.gz')
+    word2vec_gz = download('https://github.com/mmihaltz/word2vec-GoogleNews-vectors/raw/5c71c4468b3bcc1ed11a2f33090788b86ae88035/GoogleNews-vectors-negative300.bin.gz')
     word2vec_vectors = word2vec_gz.replace('.gz', '')
     if not os.path.exists(word2vec_vectors):
         assert os.system('gunzip -d --keep "%s"' % word2vec_gz) == 0
