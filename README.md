@@ -15,6 +15,8 @@ cd deep_learning_cookbook
 python3 -m venv venv3
 source venv3/bin/activate
 pip install -r requirements.txt
+sudo apt install jupyter-core
+pip install notebook
 jupyter notebook
 ```
 
