@@ -12,9 +12,17 @@ To get started, setup a virtual env, install the requirements and start the note
 ```Bash
 git clone https://github.com/DOsinga/deep_learning_cookbook.git
 cd deep_learning_cookbook
-python3 -m venv venv3
+
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+uv venv venv3 --python-preference only-managed
 source venv3/bin/activate
-pip install -r requirements.txt
+
+uv pip compile --upgrade requirements.in -o requirements.txt
+uv pip sync requirements.txt
+
+sudo apt install jupyter-core
+uv pip install notebook
 jupyter notebook
 ```
 
@@ -123,3 +131,13 @@ art, but also a lot easier to follow, so a good way to get started.
 #### [Simple Seq2Seq](https://github.com/DOsinga/deep_learning_cookbook/blob/master/Simple%20Seq2Seq.ipynb)
 
 Simple sequence-to-sequence mapping demo. The notebook shows how to teach a network how to form plurals.
+
+## Maintenance
+
+Update the dependencies with:
+
+```Bash
+source venv3/bin/activate
+python -m pip install 'pip-tools [stable]'
+pip-compile --strip-extras --upgrade requirements.in
+```

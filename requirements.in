@@ -17,11 +17,12 @@ mwparserfromhell
 nltk
 notebook
 plyvel
+pooch
 psycopg2-binary
 pyyaml
-sklearn
+scikit-learn
 spotipy
 svglib
-tensorflow==1.14
+tensorflow[and-cuda]
 tqdm
 twitter
