@@ -17,6 +17,7 @@ mwparserfromhell
 nltk
 notebook
 plyvel
+pooch
 psycopg2-binary
 pyyaml
 scikit-learn

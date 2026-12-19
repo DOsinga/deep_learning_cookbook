@@ -396,7 +396,9 @@ platformdirs==4.15.1
 plyvel==1.5.1
     # via -r requirements.in
 pooch==1.9.0
-    # via librosa
+    # via
+    #   -r requirements.in
+    #   librosa
 prometheus-client==0.27.0
     # via jupyter-server
 prompt-toolkit==3.0.53
